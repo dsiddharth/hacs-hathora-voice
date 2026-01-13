@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hathora Voice Configuration",
+        "description": "Enter your Hathora API credentials and endpoint URLs.",
+        "data": {
+          "api_token": "API Token",
+          "tts_base_url": "TTS API Base URL",
+          "stt_base_url": "STT API Base URL"
+        },
+        "data_description": {
+          "api_token": "Your Hathora API bearer token from models.hathora.dev",
+          "tts_base_url": "Base URL for the Text-to-Speech API",
+          "stt_base_url": "Base URL for the Speech-to-Text API"
+        }
+      },
+      "tts_settings": {
+        "title": "TTS Settings",
+        "description": "Configure text-to-speech options.",
+        "data": {
+          "tts_model": "TTS Model",
+          "tts_voice": "Voice",
+          "tts_speed": "Speed"
+        },
+        "data_description": {
+          "tts_model": "The TTS model to use for speech synthesis",
+          "tts_voice": "The voice to use for speech synthesis",
+          "tts_speed": "Speech speed multiplier (0.25 - 4.0)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Hathora API",
+      "invalid_auth": "Invalid API token",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "Hathora Voice is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hathora Voice Options",
+        "description": "Update your Hathora Voice configuration.",
+        "data": {
+          "api_token": "API Token",
+          "tts_base_url": "TTS API Base URL",
+          "stt_base_url": "STT API Base URL",
+          "tts_model": "TTS Model",
+          "tts_voice": "Voice",
+          "tts_speed": "Speed"
+        }
+      }
+    }
+  }
+}

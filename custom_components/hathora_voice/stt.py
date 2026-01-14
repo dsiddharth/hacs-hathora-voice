@@ -188,7 +188,7 @@ class HathoraSTTEntity(SpeechToTextEntity):
 
         # Create WAV header for raw PCM data
         sample_rate = int(metadata.sample_rate)
-        channels = 1 if metadata.channels == AudioChannels.CHANNEL_MONO else 2
+        channels = 1 if metadata.channel == AudioChannels.CHANNEL_MONO else 2
         bits_per_sample = 16  # Assuming 16-bit audio
 
         buffer = io.BytesIO()
